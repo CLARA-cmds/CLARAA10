@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
-  <link rel="stylesheet" href="history.css" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='history.css') }}" />
   <title>CLARA_WEB</title>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 
@@ -215,8 +215,8 @@
         <li><a href="/home" class="link">Home</a></li>
         <li><a href="/" class="link">Screen</a></li>
         <li><a href="/eform" class="link">Form</a></li>
-        <li><a href="/history" class="link">History</a></li>
-        <li><a href="#" class="link active">ChatBot</a></li>
+        <li><a href="/history" class="link active">History</a></li>
+        <li><a href="/Chat" class="link">ChatBot</a></li>
       </ul>
     </div>
     <a href="!SignIn.html">

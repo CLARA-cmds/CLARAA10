@@ -39,18 +39,18 @@ document.getElementById("predictionForm").addEventListener("submit", async (even
             case 0:
                 result.classList.add("result-success");
                 message = "No sign of liver cancer!";
-                window.location.href = "http://127.0.0.1:5000/templates/r0.html";
+                window.location.href = "/r0";
                 return;
             case 1:
                 result.classList.add("result-warning");
                 message = "Stage 1: Early stage detected. Consider medical consultation.";
-                window.location.href = "http://127.0.0.1:5000/templates/r1.html"; //r1
+                window.location.href = "/r1"; //r1
                 return;
             case 2:
                 result.classList.add("result-danger");
                 message = "Stage 2: High risk of liver cancer! Immediate action required!";
                 // Redirect to r2.html
-                window.location.href = "http://127.0.0.1:5000/templates/r2.html"; //r2
+                window.location.href = "/r2"; //r2
                 return; // Stop execution after redirect
             default:
                 result.classList.add("result-unknown");

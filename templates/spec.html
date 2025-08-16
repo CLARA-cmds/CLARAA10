@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
   <title>CLARA_WEB</title>
-  <link rel="stylesheet" href="spec.css" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='spec.css') }}" />
   <style>
     #cameraContainer {
       position: relative;
@@ -56,7 +56,8 @@
           <li><a href="/" class="link">Screen</a></li>
           <li><a href="/eform" class="link">Form</a></li>
           <li><a href="/history" class="link">History</a></li>
-          <li><a href="#" class="link active">ChatBot</a></li>
+          <li><a href="/Chat" class="link">ChatBot</a></li>
+          <li><a href="#" class="link active">Spectro</a></li>
         </ul>
       </div>
       <a href="!SignIn.html">
